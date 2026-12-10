@@ -6,7 +6,7 @@ This polyfill _only_ polyfills the Layers API; use the [WebXR Polyfill](https://
 
 ## Setup
 
-Download the polyfill from `build/webxr-layers-polyfill.js` and include it as a script tag.
+Download the polyfill from [`webxr-layers-polyfill.js`](https://immersive-web.github.io/webxr-layers-polyfill/webxr-layers-polyfill.js) and include it as a script tag.
 
 ```html
 <script src="webxr-layers-polyfill.js"></script>
