@@ -6,7 +6,7 @@ This polyfill _only_ polyfills the Layers API; use the [WebXR Polyfill](https://
 
 ## Setup
 
-Download the polyfill from `build/webxr-layers-polyfill.js` and include it as a script tag.
+Download the polyfill from [`webxr-layers-polyfill.js`](https://immersive-web.github.io/webxr-layers-polyfill/webxr-layers-polyfill.js) and include it as a script tag.
 
 ```html
 <script src="webxr-layers-polyfill.js"></script>
@@ -26,13 +26,9 @@ The polyfill is written in `Typescript` and bundled with `Rollup`. Build with
 $ npm run build
 ```
 
-To run the examples, create a build, then run:
+## Examples
 
-```bash
-$ npm run serve
-```
-
-and point your web browser to `http://localhost:8080/examples/layers-samples/`.
+For examples, check [layers tab of webxr-samples](https://immersive-web.github.io/webxr-samples/layers-samples/), and its source at [webxr-samples repository](https://github.com/immersive-web/webxr-samples).
 
 ## What does it do?
 
@@ -46,4 +42,4 @@ The polyfill provides polyfilled classes for the new layer types defined in the 
 
 ## License
 
-This program is free software for both commercial and non-commercial use, distributed under the Apache 2.0 license, which can be found in the LICENSE file.
+This program is free software for both commercial and non-commercial use, distributed under the Apache 2.0 license, which can be found in the [LICENSE](LICENSE) file.
